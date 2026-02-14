@@ -36,3 +36,22 @@
     transform: rotate(360deg);
   }
 }
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  margin: 20px;
+}
+.carditems {
+  /* display: flex; */
+  padding: 30px;
+  flex-basis: 23%;
+  margin: 10px; 
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+  border-radius: 5px;
+  margin: 1%;
+  height: 200px;
+  box-sizing: 0px;
+  box-sizing: content-box;
+}
