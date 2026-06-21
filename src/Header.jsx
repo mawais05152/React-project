@@ -1,7 +1,11 @@
-function Header(props) {
+import './Header.css';
+
+function Header({headerinfo,children}) {
+    console.log(headerinfo);
     return(
-        <div>
-            <div>Welcome to Header {props.email}</div>
+        <div className='header'>
+            {children}
+            <div>Welcome to Header {headerinfo.email} | {headerinfo.phone}</div>
         <div>Welcome to Header</div>
         <div>Welcome to Header</div>
         </div>
