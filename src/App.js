@@ -48,6 +48,7 @@ function App() {
         <Card/>
         <Container>
           <Row>
+            
               {blog.map((v, i) => (
                 <Col lg="3" md="6" key={i}>
                   <Product />
