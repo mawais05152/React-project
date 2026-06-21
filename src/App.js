@@ -69,7 +69,7 @@ function App() {
   );
 }
 
-export default App;
+export default App; 
 
 let Gosomewhere = ()=>{
   alert("Clik on the button is successfuly");
